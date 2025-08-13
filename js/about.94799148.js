@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkportfolio_todoapp"]=self["webpackChunkportfolio_todoapp"]||[]).push([[594],{3395:function(o,t,n){n.r(t),n.d(t,{default:function(){return s}});var r=n(641);const u={class:"about"};function a(o,t){return(0,r.uX)(),(0,r.CE)("div",u,t[0]||(t[0]=[(0,r.Lk)("h1",null,"탭 기능을 위한 창",-1)]))}var e=n(6262);const c={},p=(0,e.A)(c,[["render",a]]);var s=p}}]);
+//# sourceMappingURL=about.94799148.js.map
